@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SRM / Sourcing IF–THEN Wizard</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar__left">
+      <div class="title">SRM / Sourcing IF–THEN Wizard</div>
+      <div class="subtitle">
+        Static (no build) • localStorage only • Decision-tree workflow from Intake → FIX
+      </div>
+    </div>
+    <div class="topbar__right">
+      <button id="btnNewCase" class="btn btn--ghost" type="button">New case</button>
+      <button id="btnCopyJson" class="btn btn--ghost" type="button">Copy JSON</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <div class="card">
+        <div class="card__title">Progress</div>
+        <div class="progress">
+          <div class="progress__bar" id="progressBar"></div>
+        </div>
+        <div class="progress__text" id="progressText">0%</div>
+        <div class="chips" id="contextChips"></div>
+      </div>
+
+      <div class="card">
+        <div class="card__title">Steps (no skipping)</div>
+        <div class="stepList" id="stepList"></div>
+      </div>
+
+      <div class="card small">
+        <div class="muted">
+          Tip: You can type normally. This version preserves focus and does not re-render on every keystroke.
+        </div>
+      </div>
+    </aside>
+
+    <section class="content">
+      <div id="missingBox"></div>
+      <div id="stepContent"></div>
+
+      <div class="nav">
+        <button id="btnBack" class="btn btn--ghost" type="button">Back</button>
+        <button id="btnNext" class="btn" type="button">Next</button>
+      </div>
+
+      <div class="footnote">
+        Systems: 🗂️ eQMS • 💳 ERP • 🏭 MES
+      </div>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
